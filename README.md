@@ -14,6 +14,16 @@
 
 ---
 
+## 🎬 서비스 시연 영상 (Demo)
+
+Busan Play의 실제 서비스 화면과 주요 기능을 확인할 수 있는 시연 영상입니다.
+
+[![Busan Play Demo](https://img.youtube.com/vi/Hu4FnyVsFek/maxresdefault.jpg)](https://www.youtube.com/watch?v=Hu4FnyVsFek)
+
+[![YouTube](https://img.shields.io/badge/YouTube-서비스_시연_영상-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Hu4FnyVsFek)
+
+---
+
 ## Engineering & Troubleshooting
 
 [![Engineering Devlog](https://img.shields.io/badge/Engineering-Troubleshooting-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://jinwooleedev.github.io/busan-play-devlog/)
